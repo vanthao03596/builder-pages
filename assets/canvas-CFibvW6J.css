@@ -1,0 +1,1 @@
+html,body{background:#e9e9e7;height:100%;margin:0;font-family:system-ui,Segoe UI,Roboto,sans-serif;overflow:hidden}*,:before,:after{box-sizing:border-box}[data-canvas-world]{transform-origin:0 0;position:absolute;top:0;left:0}[data-drag-placeholder],[data-text-editing]{visibility:hidden}[data-drag-ghost]{z-index:30;pointer-events:none;position:absolute}
